@@ -1,0 +1,583 @@
+*{
+    font-family: "Exo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+span,a{
+    display: inline-block;
+
+}
+a{
+    text-decoration: none;
+}
+img{
+    max-width: 100%;
+}
+
+section{
+        background-color: #fff185;
+        border-bottom: 3px solid black;
+}
+
+/*navbar*/
+
+section .container1{
+    display: flow-root;
+    height: fit-content;
+}
+
+
+.container1 .header{
+    background-color: white;
+    margin-top: 30px;
+    width: 80%;
+    margin-inline: auto;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    border-radius: 20px;
+    padding: 10px 5px;
+    border: 2px solid #121212;
+    justify-content: space-between;
+    position: fixed;
+    left: 150px;
+    top: 0;
+    z-index: 999999999;
+}
+
+.logo{
+    margin-left: 20px;
+}
+
+.logo a{
+    color: #121212;
+    font-size: 30px;
+}
+
+.orange{
+    color: #ff6a00;
+}
+
+nav{
+    display: flex;
+}
+
+.navbar{
+    text-align: center;
+    display: flex;
+    list-style: none;
+}
+
+.navbar a{
+    color: #121212 ;
+    margin-left: 20px;
+}
+
+.navbar a:hover{
+    color: #ff6a00;
+}
+
+.subscribe button{
+    color: black;
+    font-size: 14px;
+    font-weight: 700;
+    background-color: #ffd15c;
+    padding: 10px 15px;
+    border-radius: 30px;
+    border: 2px solid black;
+    margin-right: 25px;
+}
+
+.subscribe button:hover{
+    transform: translate(3px,4px);
+}
+
+@media screen {
+    
+}
+
+/*container2*/ 
+
+.container2{
+    width: 80%;
+    display: flex;
+    padding-top: 180px;
+    position: relative;
+    margin-inline: auto;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.container2 .image{
+    display: flex;
+    position: relative;
+    rotate: 2deg;
+}
+
+.container2 img{
+    border: 5px solid #121212;
+    height: 400px;
+    width: 800px;
+    box-shadow: 5px 5px #121212 ;
+    object-fit: cover;
+}
+.container2 .image p{
+    position: absolute;
+    right: 0;
+    top: -25px;
+    background-color: #fa2d37;
+    color: white;
+    padding: 10px 20px;
+    border: 2px solid #121212;
+    box-shadow: #121212 3px 3px;
+    rotate: 8deg;
+}
+
+.content .txt1{
+    background-color: black;
+    color: white;
+    padding: 10px 20px ;
+    box-shadow: 3px 3px black; 
+    width: fit-content;
+    margin-bottom: 50px;
+}
+
+.content .txt2 .sp1{
+    font-size: 72px;
+    color: black;
+    font-weight: bolder;
+    text-shadow: 3px 3px #212121;
+}
+
+.content .txt2 .sp2{
+    font-size: 72px;
+    color: #e8000c;
+    font-weight: bolder;
+    text-shadow: 3px 3px #212121;
+}
+
+.txt2 .sp3{
+    font-size: 72px;
+    color: #145efc;
+    font-weight: bolder;
+    text-shadow: 3px 3px #5b5959;
+}
+
+.content .txt3{
+    width: 80%;
+    border: 3px solid black;
+    background-color: white;
+    font-size: 24px;
+    padding: 10px;
+    box-shadow: #121212 3px 3px;
+    margin-bottom: 30px;
+}
+
+.content .button1{
+    border: 3px solid black;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 15px 50px;
+    box-shadow: 5px 5px black;
+    margin-right: 10px;
+}
+
+.content .button2{
+    border: 3px solid black;
+    background-color: white;
+    color: black;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 15px 50px;
+    box-shadow: 5px 5px black;
+    margin-left: 10px;
+}
+
+/*Articles-section*/
+
+article{
+    background-color: #f5f5f5;
+    border-bottom: 3px solid black;
+    height: fit-content;
+}
+
+.Articles-section{
+        width: 80%;
+        margin-inline: auto;
+        display: flex;
+        flex-wrap: wrap;
+        padding-top: 50px;
+        padding-bottom: 50px;
+        justify-content: space-between;
+}
+
+.Articles-section .right-content{
+    width: 65%;
+}
+
+.right-content .header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.right-content .header .txt1{
+    font-size: 42px;
+    font-weight: bolder;
+}
+
+.right-content .header .txt2{
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: black;
+    box-shadow: black 3px 3px;
+    padding: 5px 15px;
+    rotate: 2deg;
+}
+
+.right-content .comment1{
+    border: 3px solid black;
+    box-shadow: 5px 5px black;
+    height: fit-content;
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.right-content .comment1 .image{
+    position: relative;
+    width: 40%;
+    margin-right: 20px;
+}
+
+.right-content .comment1 .image img{
+    width: 100%;
+    border: 2px solid black;
+
+}
+
+.right-content .comment1 .image p{
+    position: absolute;
+    right: 0;
+    top: -15px;
+    background-color: #fa2d37;
+    color: white;
+    padding: 5px 10px;
+    border: 2px solid #121212;
+    box-shadow: #121212 2px 2px;
+    rotate: 8deg;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.right-content .sub .txt1{
+    background-color: #ffde21;
+    color: black;
+    border: 2px solid black;
+    font-size: 12px;
+    font-weight: bolder;
+    padding: 5px 10px;
+    box-shadow: 3px 3px black;
+    width: fit-content;
+    margin-bottom: 10px;
+}
+
+.right-content .sub .txt2{
+    color: black;
+    font-size: 24px;
+    font-weight: bolder;
+    margin: 10px 0 10px 0;
+}
+
+.right-content .sub .txt3{
+    font-size: 18px;
+    margin: 10px 0 20px 0;
+}
+
+.right-content .spn{
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.right-content .spn .spn2{
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+}
+
+/*left-content*/
+
+.Articles-section .left-content{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: sticky;
+    top: 30px;
+    right: 0;
+    width: 30%;
+    height: fit-content;
+}
+
+.Articles-section .left-content .TRENDING{
+    border: 3px solid black;
+    box-shadow: 5px 5px black;
+    height: fit-content;
+    padding: 20px;
+}
+
+.Articles-section .left-content .TRENDING h2{
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.Articles-section .left-content .TRENDING .trend1{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.Articles-section .left-content .TRENDING .trend1 .right{
+    font-size: 36px;
+    font-weight: 900;
+    color: #f52c36;
+}
+
+.Articles-section .left-content .TRENDING .trend1 .left p{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.Articles-section .left-content .TRENDING .trend1 .left span{
+    columns: #8f8f8fa2;
+    font-size: 14px;
+    margin: 5px;
+}
+
+.Articles-section .left-content .CATEGORIES{
+    border: 3px solid black;
+    box-shadow: 5px 5px black;
+    height: fit-content;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Articles-section .left-content .CATEGORIES h2{
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+
+.Articles-section .left-content .CATEGORIES .cat{
+    border: 3px solid black;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: lightgoldenrodyellow;
+}
+
+.Articles-section .but{
+    width: 65%;
+    text-align: center;
+}
+
+.Articles-section .but button{
+    color: white;
+    background-color: black;
+    box-shadow: 5px 5px black;
+    padding: 15px 40px;
+    font-size: 20px;
+    font-weight: bolder;
+    margin-top: 10px;
+}
+
+/*AUTHORS-section*/
+
+.AUTHORS{
+    background-color: #ffd230;
+    border-bottom: 3px solid black;
+}
+
+.AUTHORS .container{
+    width: 80%;
+    margin-inline: auto;
+}
+
+.AUTHORS .header{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    padding: 50px 0 50px 0;
+}
+
+.AUTHORS .header h1{
+
+}
+
+.AUTHORS .content{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.AUTHORS .content .author1{
+    width: calc(100%/3 - 30px);
+    display: flex;
+    flex-direction: column;
+    gap: 20px ;
+    background-color: lightpink;
+    margin-bottom: 50px;
+    align-items: center;
+    text-align: center;
+    border: 3px solid black;
+    box-shadow: 5px 5px black;
+    position: relative;
+    height: fit-content;
+    padding: 30px;
+}
+
+.AUTHORS .content .author1 img{
+    width: 140px;
+    border: 5px solid black;
+}
+
+.AUTHORS .content .author1 .text1{
+    background-color: #fb2c36;
+    color: white;
+    border: 2px solid black;
+    font-size: 12px;
+    font-weight: bolder;
+    padding: 3px 8px;
+    box-shadow: 3px 3px black;
+    width: fit-content;
+    margin-bottom: 10px;
+    position: absolute;
+    right: 13px;
+    top: 15px;
+    rotate: 10deg;
+    margin: 10px;
+}
+
+.AUTHORS .content .author1 .text2{
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.AUTHORS .content .author1 .text3{
+    font-size: 16px;
+    font-weight: bold;
+    color: #525252;
+}
+
+/*footer*/
+
+.footer {
+    background: #000;
+    color: #fff;
+    padding: 50px 0 20px;
+}
+
+.footer .container {
+    width: 85%;
+    margin: auto;
+}
+
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-col {
+    width: 30%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h2 {
+    font-size: 20px;
+}
+
+.footer-col p {
+    margin-top: 15px;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+
+.footer-col h3 {
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+
+.newsletter input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: transparent;
+    border: 1px solid #555;
+    color: #fff;
+}
+
+.newsletter button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    background: #ffd700;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.footer hr {
+    margin: 40px 0;
+    border: 0;
+    border-top: 1px solid #444;
+}
+
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #aaa;
+}
+
+.footer-bottom .links a {
+    margin-left: 20px;
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+}
